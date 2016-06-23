@@ -7,6 +7,8 @@
 
 - [[Allgemeines Einrichten von Sublime Text]]
 - [[Zusätzliches Einrichten von Sublime Text für Rust-Programmierer]]
+- ...
+- [[Sublime Cheat Sheet]]
 
 **Git**
 
