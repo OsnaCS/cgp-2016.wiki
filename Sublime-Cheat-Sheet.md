@@ -1,5 +1,3 @@
-# Sublime Cheat Sheet
-
 Sublime versteht viele Shortcuts, um schnelles Arbeiten zu ermöglichen. Es ist nicht zwingend nötig, alle Shortcuts zu kennen. Um aber nach einiger Zeit seine Produktivität zu steigern, empfiehlt es sich, wenigstens die Wichtigsten zu beherrschen. 
 
 Standard-Shortcuts:
