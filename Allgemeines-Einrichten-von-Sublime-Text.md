@@ -39,7 +39,7 @@ Installiert nun zunächst das Paket "Whitespace" (nicht "Highlight Whitespaces")
 
 Öffnet eure (in JSON geschriebene) Konfigurationsdatei mit 'Preferences' >> 'Settings -- User'. Diese sollte noch (bis auf eventuell geschweifte Klammern) leer sein. Kopiert diesen Inhalt in eure Konfiguration und speichert ab:
 
-```json
+```
 {
     // Important: remove whitespaces and ensure single trailing newline
     "remove_trailing_whitespace_on_save": true,
@@ -80,3 +80,17 @@ Ein paar empfohlene Einstellungen, die aber nicht zwingend sind:
 - `color_scheme`: [Solarized](http://ethanschoonover.com/solarized) ist ein Farbschema, das extra zum Programmieren und zum Schonen der Augen entwickelt wurde. Weitere Farbschemata können über 'Preferences' >> 'Color Scheme' eingestellt werden.
 - `enable_tab_scrolling`: Wenn dies aktiviert ist, behalten die Tabs immer eine gewisse Mindestbreite, allerdings muss man aber eventuell durch die Tabs scrollen, da nicht alle Tabs sichtbar sind. Empfohlen mit `false` zu deaktivieren.
 - `font_face`: Schriftarten sind wichtiger, als man denkt. Ich kann ["Fira Code"](https://github.com/tonsky/FiraCode), ["Inconsolata"](http://www.levien.com/type/myfonts/inconsolata.html) oder ["Source Code Pro"](https://github.com/adobe-fonts/source-code-pro) empfehlen. Diese müssen aber unter Umständen noch heruntergeladen und installiert werden ([Anleitung Ubuntu](https://wiki.ubuntuusers.de/Schriften/#Installation)). Ihr könnt auch bei der Standardschriftart bleiben, nur nutzt auf jeden Fall keine Schriftart mit variabler Breite!
+
+### Auskommentieren aktivieren
+
+Ein nützliches Shortcut muss leider erst aktiviert werden. Öffnet dazu 'Preferences' >> 'Key Bindings -- User' und kopiert diese Zeile zwischen die eckigen Klammern:
+
+```
+{ "keys": ["ctrl+shift+7"], "command": "toggle_comment", "args": { "block": false } }
+```
+
+# Weiteres
+
+Je nachdem in welcher Gruppe ihr seid, lest bitte noch [[Zusätzliches Einrichten von Sublime Text für Rust-Programmierer]] bzw ???.
+
+Außerdem wird es helfen, sich mit den wichtigsten Shortcuts und Befehlen aus Sublime anzufreunden: [[Sublime Cheat Sheet]].
