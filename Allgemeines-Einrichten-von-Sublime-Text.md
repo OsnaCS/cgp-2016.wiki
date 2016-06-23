@@ -23,9 +23,9 @@ Um Sublime effizient nutzen zu können, installieren wir uns nun ein paar Plugin
 
 PackageControl ist ein wunderbares Plugin zur Verwaltung von Plugins. Installiert dieses Plugin, indem ihr den Python-Code von [dieser Seite](https://packagecontrol.io/installation)(`import urllib ... write(by)`) in die Zwischenablage kopiert. In Sublime öffnet ihr nun die interne Console über 'View' >> 'Show Console', fügt den kopierten Code in das Eingabefeld unter der Console ein und drückt Enter. Nach kurzem Warten sollte es fertig installiert sein und ihr solltet dann Sublime einmal neustarten. 
 
-Um zu testen, ob die Installation funktioniert hat, öffnet mit mit `[Strg]` + `[Shift]` + `[P]` die Kommando-Panel. Hier könnt ihr mit Fuzzy-Matching (ihr müsst nicht *exakt* tippen, was ihr sucht) nach Befehlen suchen, um diese auszuführen. Sucht nach "Package"; nun sollten mehrere Befehle, wie "Package Control: Add Channel", gezeigt werden. Nun könnt ihr jederzeit **neue Plugins installieren**, indem ihr ...
+Um zu testen, ob die Installation funktioniert hat, öffnet mit mit `[Strg]` + `[Shift]` + `[P]` das Kommando-Panel. Hier könnt ihr mit Fuzzy-Matching (ihr müsst nicht *exakt* tippen, was ihr sucht) nach Befehlen suchen, um diese auszuführen. Sucht nach "Package"; nun sollten mehrere Befehle, wie "Package Control: Add Channel", gezeigt werden. Nun könnt ihr jederzeit **neue Plugins installieren**, indem ihr ...
 
-1. Mit `[Strg]` + `[Shift]` + `[P]` die Kommando-Panel öffnet
+1. Mit `[Strg]` + `[Shift]` + `[P]` das Kommando-Panel öffnet
 2. Nach dem Eintrag "Package Control: Install Package" sucht (es reicht oft nur "install" einzugeben) und mit Enter auszuführt
 3. Kurz wartet
 4. Nach dem Plugin sucht
