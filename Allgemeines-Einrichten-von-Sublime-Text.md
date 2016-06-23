@@ -1,8 +1,8 @@
 ### Vorwort
 
-Auf dieser Seite wird beschrieben, wie ihr den Editor „Sublime Text“ (oft auch nur „Sublime“) einrichtet, um möglichst effektiv zu programmieren. Falls während des Tutorials etwas nicht  wie beschrieben funktioniert und euer Sitznachbar auch nicht Bescheid weiß, richtet euch am Besten direkt an den Tutor eures Vertrauens 
+Auf dieser Seite wird beschrieben, wie ihr den Editor „Sublime Text“ (oft auch nur „Sublime“) einrichtet, um möglichst effektiv zu programmieren. Falls während des Tutorials etwas nicht  wie beschrieben funktioniert und euer Sitznachbar auch nicht Bescheid weiß, richtet euch am Besten direkt an den Tutor eures Vertrauens :wink:.
 
-In diesem Tutorial werden einige Konventionen benutzt. Z.B. werden Tasten mit Monospace in eckigen Klammern gekennzeichnet, also z.B. `[Z]`. `[Strg]`, `[Alt]` und `[Shift]` sollten klar sein; mit `[Super]` ist die „Windows“- bzw. „Start“-Taste gemeint. Code-Tags wie `$ foo bar` bedeuten, dass `foo bar` (ohne Dollar-Zeichen!) auf dem Terminal ausgeführt wird.
+In diesem Tutorial werden einige Konventionen benutzt. Z.B. werden Tasten mit Monospace in eckigen Klammern gekennzeichnet, also z.B. `[Z]`. `[Strg]`, `[Alt]` und `[Shift]` sollten klar sein; mit `[Super]` ist die „Windows“- bzw. „Start“-Taste gemeint. Code-Tags wie `$ foo bar` bedeuten, dass `foo bar` (ohne Dollar-Zeichen!) auf dem Terminal ausgeführt wird. Eine Auflistung 'FooBar' >> 'Cheese' bedeutet, dass ihr in der Menüleiste erste den Eintrag "FooBar" und im aufklappenden Untermenü den Eintrag "Cheese" anklicken sollt.
 
 # Vorbereitung
 
@@ -13,7 +13,7 @@ Auf den CIP-PCs sollte bereits Sublime 3 installiert sein. Um das zu testen, sta
 
 Vergewissert euch anschließend, dass ihr Version 3 installiert habt indem ihr `$ subl --version` ausführt. Versionen der Bauart `3xxx` sind richtig.
 
-Falls einer der Schritte bei euch nicht das gewünschte Ergebnis erzielt obwohl ihr an einem CIP-PC sitzt, sagt dem Tutor eures Vertrauens Bescheid :wink:. Falls ihr an einem eigenen PC arbeitet, könnt ihr Sublime [von hier](https://www.sublimetext.com/3) installieren (nicht selber auf CIP-PCs installieren!).
+Falls einer der Schritte bei euch nicht das gewünschte Ergebnis erzielt obwohl ihr an einem CIP-PC sitzt, sagt einem Tutor Bescheid. Falls ihr an einem eigenen PC arbeitet, könnt ihr Sublime [von hier](https://www.sublimetext.com/3) installieren (nicht selber auf CIP-PCs installieren!).
 
 # Einrichtung
 
@@ -30,3 +30,53 @@ Um zu testen, ob die Installation funktioniert hat, öffnet mit mit `[Strg]` + `
 3. Kurz wartet
 4. Nach dem Plugin sucht
 5. Dieses mit `[Enter]` installiert
+
+### Plugin `Whitespace`
+
+Installiert nun zunächst das Paket "Whitespace" (nicht "Highlight Whitespaces").
+
+### Konfiguration
+
+Öffnet eure (in JSON geschriebene) Konfigurationsdatei mit 'Preferences' >> 'Settings -- User'. Diese sollte noch (bis auf eventuell geschweifte Klammern) leer sein. Kopiert diesen Inhalt in eure Konfiguration und speichert ab:
+
+```json
+{
+    // Important: remove whitespaces and ensure single trailing newline
+    "remove_trailing_whitespace_on_save": true,
+    "ensure_single_trailing_newline": true,
+    "ignore_whitespace_only_lines": false,
+    "ignore_whitespace_on_current_line": false,
+
+    // Important: check line length
+    "rulers":
+    [
+        80,
+        100
+    ],
+
+    // Important: the same settings for all attendees
+    "tab_size": 4,
+    "translate_tabs_to_spaces": true,
+
+    // Personal preferences, explained below
+    "auto_complete_commit_on_tab": true,
+    "color_scheme": "Packages/Color Scheme - Default/Solarized (Dark).tmTheme",
+    "enable_tab_scrolling": false,
+    // "font_face": "Fira Code", // activate this after downloading the font
+
+    // Sublime inserted this, don't mess with this :P
+    "ignored_packages":
+    [
+        "Vintage"
+    ]
+}
+```
+
+Der erste Block an Konfigurationen ist wichtig, um gewisse Eigenschaften der Dateien permanent aufrecht zu erhalten. Der zweite Block fügt zwei leichte vertikale Linien nach 80 und nach 100 Zeichen hinzu, sodass es einfacher wird die maximale Zeichenlänge einzuhalten. Diese beiden Stil-Richtlinien werden beim Erstellen eines Pull-Requests automatisch geprüft.
+
+Ein paar empfohlene Einstellungen, die aber nicht zwingend sind:
+
+- `auto_complete_commit_on_tab`: Sobald diese Einstellung aktiviert ist, übernimmt man den Vorschlag der Autovervollständigung mit `[Tab]` statt mit `[Enter]`. Dies scheint zunächst einmal komisch, da es anders ist als in anderen Editoren, hat aber auf lange Sicht deutliche Vorteile (weniger Mehrdeutigkeit, bessere Erreichbarkeit, ...).
+- `color_scheme`: [Solarized](http://ethanschoonover.com/solarized) ist ein Farbschema, das extra zum Programmieren und zum Schonen der Augen entwickelt wurde. Weitere Farbschemata können über 'Preferences' >> 'Color Scheme' eingestellt werden.
+- `enable_tab_scrolling`: Wenn dies aktiviert ist, behalten die Tabs immer eine gewisse Mindestbreite, allerdings muss man aber eventuell durch die Tabs scrollen, da nicht alle Tabs sichtbar sind. Empfohlen mit `false` zu deaktivieren.
+- `font_face`: Schriftarten sind wichtiger, als man denkt. Ich kann ["Fira Code"](https://github.com/tonsky/FiraCode), ["Inconsolata"](http://www.levien.com/type/myfonts/inconsolata.html) oder ["Source Code Pro"](https://github.com/adobe-fonts/source-code-pro) empfehlen. Diese müssen aber unter Umständen noch heruntergeladen und installiert werden ([Anleitung Ubuntu](https://wiki.ubuntuusers.de/Schriften/#Installation)). Ihr könnt auch bei der Standardschriftart bleiben, nur nutzt auf jeden Fall keine Schriftart mit variabler Breite!
