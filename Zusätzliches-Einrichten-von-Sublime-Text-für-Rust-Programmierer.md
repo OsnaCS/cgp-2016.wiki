@@ -21,3 +21,5 @@ Installiert zuerst das Plugin "Anaconda" und danach das Plugin "anaconda_rust" a
         ]
     }
 ```
+
+Nun wird bei jedem Speichern einer Rust Datei `rustfmt` aufgerufen und so eure Datei richtig formatiert. Außerdem erhaltet ihr Autovervollständigungs-Vorschläge und einen Linter, der beim Speichern Fehler im Quelltext markiert. Zuletzt könnt ihr durch Drücken von `[Strg]` + `[.]` und `[Strg]` + `[D]` (direkt danach) die Dokumentation der Funktion aufrufen, in der sich der Cursor gerade befindet. `[G]` statt `[D]` springt zur Definition.
