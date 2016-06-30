@@ -37,7 +37,7 @@ Installiert nun zunächst das Paket "Whitespace" (nicht "Highlight Whitespaces")
 
 ### GLSL Syntax Highlighting
 
-Um Shader gut zu bearbeiten, braucht ihr ein GLSL Syntax Highlighting. Installiert dazu das Plugin "OpenGL Shading Language (GLSL)". Um nun die Syntax mit Dateiendungen (`.fs`, `.vs`, `.gs`, ...) zu assoziieren, öffnet eine Datei mit dieser Endung und klickt 'View' >> 'Syntax' >> 'Open all with current extension' >> 'GLSL'. 
+Um Shader gut zu bearbeiten, braucht ihr ein GLSL Syntax Highlighting. Installiert dazu das Plugin "OpenGL Shading Language (GLSL)". Um nun die Syntax mit Dateiendungen (`.vert` und `.frag`, eventuell auch `.tesc`, `.tese`, `.geom` und `.comp`) zu assoziieren, öffnet eine Datei mit dieser Endung und klickt 'View' >> 'Syntax' >> 'Open all with current extension' >> 'GLSL'. 
 
 ### Konfiguration
 
