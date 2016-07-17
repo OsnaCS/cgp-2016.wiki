@@ -77,6 +77,7 @@ $ git config --global core.editor "nano"
 
 -------------
 
+### Nächste Schritte
 Nun ist Git soweit eingerichtet, dass ihr mit der Git-Einführung eurer Gruppe anfangen könnt:
 
 - Gruppe A
