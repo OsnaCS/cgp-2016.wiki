@@ -1,5 +1,5 @@
 ### Hallo!
-... an alle Teilnehmer des Computergrafikpraktikums 2016! In diesem Wiki findet ihr diverse nützliche Informationen zum Umgang mit Git, zum Einrichten eures Editors und zu weiteren Themen. Wenn ihr gerade das erste mal hier seid, sucht ihr wahrscheinlich den Artikel [[Git einrichten]].
+... an alle Teilnehmer des Computergrafikpraktikums 2016! In diesem Wiki findet ihr diverse nützliche Informationen zum Umgang mit Git, zum Einrichten eures Editors und zu weiteren Themen. Wenn ihr gerade das erste Mal hier seid, sucht ihr wahrscheinlich den Artikel [[Git einrichten]].
 
 ### Informationen für alle
 
