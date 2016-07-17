@@ -95,6 +95,4 @@ Ein nützliches Shortcut muss leider erst aktiviert werden. Öffnet dazu 'Prefer
 
 # Weiteres
 
-Je nachdem in welcher Gruppe ihr seid, lest bitte noch [[Zusätzliches Einrichten von Sublime Text für Rust-Programmierer]] bzw ???.
-
-Außerdem wird es helfen, sich mit den wichtigsten Shortcuts und Befehlen aus Sublime anzufreunden: [[Sublime Cheat Sheet]].
+Es wird euch später helfen, euch mit den wichtigsten Shortcuts und Befehlen aus Sublime anzufreunden: [[Sublime Cheat Sheet]].
