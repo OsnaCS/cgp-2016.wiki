@@ -52,6 +52,6 @@ Folgende Befehle sollten nun funktionieren:
 - `rustc -V` => `1.10.0`
 - `cargo -V` => irgendwas...
 - `rustfmt -V` => `0.5.0`
-- `racer complete std::io::B` => Einige Vorschläge wie `BufferedReader`
+- `racer complete std::io::B` => Einige Vorschläge wie `BufReader`
 
 Falls etwas nicht funktioniert, sagt jemandem Bescheid.
