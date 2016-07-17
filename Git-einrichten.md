@@ -1,5 +1,5 @@
 ## 1. GitHub Account erstellen
-Erstellt euch einen GitHub Account (oben rechts auf "Sign up"). Nutzt am besten eure Uni-Email Adresse, da ihr so später einfacher ein Angebot nur für Studenten in Anspruch nehmen könnt. Falls ihr schon ein Github Account habt, könnt ihr auch das nutzen.
+Erstellt euch einen GitHub Account (oben rechts auf "Sign up"). Nutzt am besten eure Uni-Email Adresse, da ihr so später einfacher ein Angebot nur für Studenten in Anspruch nehmen könnt. Falls ihr schon einen Github Account habt, könnt ihr auch den nutzen.
 
 Euer "Username" ist halbwegs wichtig, da er später in vielen Links von euren Repositories steht. Der Link zu eurem Benutzeraccount ist z.B. [github.com/torvalds](https://github.com/torvalds) und der Link zu einem Repository ist dann [github.com/torvalds/linux](https://github.com/torvalds/linux). Nutzt am besten entweder nur euren Nachnamen (torvalds) oder euren vollen Namen in CamelCase (MiriamBeutel, LukasKalbertodt).
 
@@ -14,7 +14,7 @@ $ ssh-keygen -t rsa -b 4096 -C "wwacker@uos.de"
 Wenn ihr gefragt werdet, in welcher Datei der Key gespeichert werden soll, drückt einfach Enter, ohne etwas einzugeben.
 Danach wird nach einem Passwort gefragt. Dies wird genutzt, um euren Key zu verschlüsseln und ihr braucht es, wenn ihr euren Schlüssel verwenden wollt. Selbstverständlich sollte das Passwort nicht zu kurz oder einfach sein.
 
-Nachdem ihr das Passwort zweimal eingegeben habt, wird euch der sog. Fingerprint eures Keys angezeigt als auch, wohin die Datei gespeichert wurde:
+Nachdem ihr das Passwort zweimal eingegeben habt, wird euch sowohl der sog. Fingerprint eures Keys angezeigt als auch, wohin die Datei gespeichert wurde:
 ``` bash
 Your identification has been saved in /home//wwacker/.ssh/id_rsa.
 Your public key has been saved in /home/wwacker/.ssh/id_rsa.pub.
