@@ -16,3 +16,4 @@
 
 - [[Rust einrichten]]
 - [Download: Rust Basics Präsentation](https://myshare.uni-osnabrueck.de/f/caa2f41055/?raw=1)
+- [Download: Rust Kapitel 2](https://myshare.uni-osnabrueck.de/f/e625b95213/?raw=1)
