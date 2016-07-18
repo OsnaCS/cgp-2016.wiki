@@ -11,7 +11,7 @@ Installiert zuerst das Plugin "Anaconda" und danach das Plugin "anaconda_rust" a
     },
     {
         "command": "rust_doc", "keys": ["ctrl+.", "ctrl+d"], "context": [
-            {"key": "selector", "operator": "equal", "operan": "source.rust"}
+            {"key": "selector", "operator": "equal", "operand": "source.rust"}
         ]
     }
 ```
