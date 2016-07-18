@@ -80,6 +80,5 @@ $ git config --global core.editor "nano"
 ### Nächste Schritte
 Nun ist Git soweit eingerichtet, dass ihr mit der Git-Einführung eurer Gruppe anfangen könnt:
 
-- [Gruppe A](https://github.com/OsnaCS/cgp-2016/wiki/GitIntro-GroupA)
-- Gruppe B
+- [Gruppe A & B](https://github.com/OsnaCS/avz-run/wiki/GitIntro-GroupA)
 - [Gruppe C](https://github.com/LukasKalbertodt/cgp-learn)
