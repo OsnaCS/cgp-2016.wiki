@@ -4,6 +4,7 @@
 **Git**
 
 - [[Git einrichten]]
+- [Download: Git Präsentation](https://myshare.uni-osnabrueck.de/f/3677e53652/?raw=1)
 
 **Sublime Text (Texteditor)**
 
