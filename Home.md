@@ -15,3 +15,4 @@
 **Rust**
 
 - [[Rust einrichten]]
+- [Download: Rust Basics Präsentation](https://myshare.uni-osnabrueck.de/f/caa2f41055/?raw=1)
