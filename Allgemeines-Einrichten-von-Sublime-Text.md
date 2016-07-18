@@ -35,13 +35,6 @@ Um zu testen, ob die Installation funktioniert hat, öffnet mit mit `[Strg]` + `
 
 Installiert nun zunächst das Paket "Whitespace" (nicht "Highlight Whitespaces").
 
-Bearbeitet außerdem noch eure Konfiguration unter 'Preferences' >> 'Settings -- User' und fügt diese Werte hinzu:
-
-```
-    "remove_trailing_whitespace_on_save": true,
-    "ensure_single_trailing_newline": true,
-```
-
 ### GLSL Syntax Highlighting
 
 Um Shader gut zu bearbeiten, braucht ihr ein GLSL Syntax Highlighting. Installiert dazu das Plugin "OpenGL Shading Language (GLSL)". Um nun die Syntax mit Dateiendungen (`.vert` und `.frag`, eventuell auch `.tesc`, `.tese`, `.geom` und `.comp`) zu assoziieren, öffnet eine Datei mit dieser Endung und klickt 'View' >> 'Syntax' >> 'Open all with current extension' >> 'OpenGL Shading Language' >> 'GLSL'. 
