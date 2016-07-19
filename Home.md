@@ -17,3 +17,5 @@
 - [[Rust einrichten]]
 - [Download: Rust Basics Präsentation](https://myshare.uni-osnabrueck.de/f/caa2f41055/?raw=1)
 - [Download: Rust Kapitel 2](https://myshare.uni-osnabrueck.de/f/e625b95213/?raw=1)
+- [Download: Rust Module, Crates und cargo](https://myshare.uni-osnabrueck.de/f/9518006f69/?raw=1)
+- [Download: Rust Generics, Traits und Closures](https://myshare.uni-osnabrueck.de/f/3e240b95af/?raw=1)
