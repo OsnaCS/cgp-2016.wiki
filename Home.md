@@ -19,3 +19,5 @@
 - [Download: Rust Kapitel 2](https://myshare.uni-osnabrueck.de/f/e625b95213/?raw=1)
 - [Download: Rust Module, Crates und cargo](https://myshare.uni-osnabrueck.de/f/9518006f69/?raw=1)
 - [Download: Rust Generics, Traits und Closures](https://myshare.uni-osnabrueck.de/f/3e240b95af/?raw=1)
+- [Download: Rust Option und Result Tipps](https://myshare.uni-osnabrueck.de/f/1f008ab912/?raw=1)
+- [Download: Rust Strings](https://myshare.uni-osnabrueck.de/f/99f3f6bf36/?raw=1)
